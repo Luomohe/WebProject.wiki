@@ -22,3 +22,9 @@ Web应用建模：<br>
     UI：UI类用于控制DOM的展现逻辑。<br>
     Images：用于管理图片资源。<br>
     ![](http://pan.baidu.com/s/1pJ1cNJP)<br>
+适应性建模 （Customization Modeling）<br>
+    • 目标<br>
+    – 根据用户上下文（context）特性，给用户提供合适的展示方法<br>
+    – 静态建模: 不同上下文不同模型<br>
+    – 动态建模: 一个模型+ 适应性规则<br>
+    • 产出<br>
