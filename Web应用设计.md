@@ -8,6 +8,9 @@
 ### 暂停界面
 ![](http://d.pcs.baidu.com/thumbnail/643cb73853148d8c950c82a87783ae12?fid=389406673-250528-814296673351610&time=1435154400&rt=pr&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-nbuaTeOf8TqUtcAlZzZlNyujNeg%3d&expires=8h&prisign=unknow&chkbd=0&chkv=0&size=c1600_u900&quality=90)<br>
 
+说明：在按下暂停按钮后，跳转到暂停界面。背景保持游戏暂停时的画面，中央出现驴子形象以及回到主界面和继续游戏按钮。两按钮分别用于回到主界面和恢复游戏。<br>
+### 游戏中的道具效果以及云的效果实现
+
 <div width:400px; height:200px; overflow-y:hidden; position: absolute;> 
 <div position:absolute; z-index:1;>
 <img src="http://d0.pcs.baidu.com/thumbnail/2fc23d05794060a82595c944c2c4a080?fid=389406673-250528-975580080487086&time=1435154400&rt=pr&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-ldy0qm34ZoPtqhYmqpuxzgWLoxY%3d&expires=8h&prisign=unknow&chkbd=0&chkv=0&size=c256_u256&quality=90">
